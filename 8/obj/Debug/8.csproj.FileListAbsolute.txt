@@ -1,0 +1,7 @@
+C:\Users\user\source\repos\8\obj\Debug\8.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\8\obj\Debug\8.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\8\bin\Debug\8.exe.config
+C:\Users\user\source\repos\8\bin\Debug\8.exe
+C:\Users\user\source\repos\8\bin\Debug\8.pdb
+C:\Users\user\source\repos\8\obj\Debug\8.exe
+C:\Users\user\source\repos\8\obj\Debug\8.pdb
